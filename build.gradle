@@ -134,7 +134,7 @@ dependencies {
 	implementation 'com.azure:azure-identity:1.10.0'
 
 	// CSV and Excel Processing
-	implementation 'com.opencsv:opencsv:5.9'
+	implementation 'com.opencsv:opencsv:5.12.0'
 	implementation 'org.apache.poi:poi:5.2.5'
 	implementation 'org.apache.poi:poi-ooxml:5.2.5'
 
